@@ -1,0 +1,30 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-90941",
+  "models": [
+    "gpt-6.3-astra (high)"
+  ],
+  "harness": "OpenAI Codex",
+  "started": "2026-12-26T12:32:53Z",
+  "ended": "2026-12-26T12:43:43Z",
+  "events": 36,
+  "events_with_time": 36,
+  "complete": false,
+  "omitted": [
+    "Problem-specific selection from the original proof-development session; other tasks, administrative steps, private context and unrelated conversation excluded. Includes the public progress messages and the technical commands, not internal deliberation.",
+    "Some queries and long outputs are excerpts. The original tool already truncated some public issue and paper text. PDF extraction artifacts retained. Working-directory and generic tool wrappers can be absent. IDs are local aliases. UTC milliseconds retained in utc_exact.",
+    "The two asynchronous launches returned only process metadata; their printed results appear in the subsequent collection calls. Later publication, separate audits and packaging are outside this window."
+  ],
+  "removed": {
+    "source identity and runtime identifiers": "replaced with local aliases or omitted"
+  },
+  "unreadable_lines": 0,
+  "kind": "session",
+  "sources": [
+    {
+      "file": "proof-session.jsonl",
+      "sha256": "2d0d05fcb5e4ec8383db79a1d4a07761081fc12d17cc73d0360531d782553b44",
+      "records": 11849
+    }
+  ]
+}
