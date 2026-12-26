@@ -1,0 +1,6 @@
+OU grids and segment time points: 96 17360
+Largest centered-time variance / bound: 0.99132323417099
+Three false variants rejected.
+Rational ceilings on S, control energy and mean abs-log / eps: 601/100000000 14787/400000000 350781000601/100000000000000
+Exact-algorithm Gaussian grids and cells checked by Taylor recurrences: 36 5190
+Three false variants rejected.
